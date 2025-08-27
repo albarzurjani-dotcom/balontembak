@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+canvas {
+    border: 2px solid #333;
+    background-color: #add8e6; /* Warna langit */
+    cursor: crosshair;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#gameOverMessage {
+    margin-top: 20px;
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+}
